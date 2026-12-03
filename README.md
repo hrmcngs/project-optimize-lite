@@ -46,19 +46,18 @@ This is an instruction-based skill, not a standalone executable. Creating this f
 
 ## Minecraft runtime optimization skill
 
-For Minecraft mod tick-time, allocation, networking, rendering, and runtime Lisp work, read [minecraft-runtime-optimize](skills/minecraft-runtime-optimize/SKILL.md). It provides a focused method for finding redundant work, preserving behavior, measuring before/after results, and distinguishing microbenchmarks from in-game performance. Its [Lisp environment example](skills/minecraft-runtime-optimize/references/lisp-environments.md) explains when per-evaluation map copies can be removed safely.
+For Minecraft mod tick-time, allocation, networking, and rendering work, read [minecraft-runtime-optimize](skills/minecraft-runtime-optimize/SKILL.md). It provides a focused method for finding redundant work, preserving behavior, measuring before/after results, and distinguishing microbenchmarks from in-game performance.
 
 Example prompt:
 
 > Read `skills/minecraft-runtime-optimize/SKILL.md` and optimize /path/to/mod. Preserve gameplay and validation, measure the affected runtime path before and after, and report tests and unverified in-game behavior.
 
-Copy `skills/minecraft-runtime-optimize` with its `references` directory into your agent's skills directory to install it, or ask the agent to read the skill path directly. This repository does not install it automatically.
+Copy `skills/minecraft-runtime-optimize` into your agent's skills directory to install it, or ask the agent to read the skill path directly. This repository does not install it automatically.
 
 ## Files
 
 - `skills/project-optimize-lite/SKILL.md`: Inspection, cleanup, optimization, security, and verification workflow.
 - `skills/minecraft-runtime-optimize/SKILL.md`: Focused Minecraft runtime optimization workflow.
-- `skills/minecraft-runtime-optimize/references/lisp-environments.md`: Reusable Lisp environment optimization example.
 - `README.md`: Usage instructions.
 - `LICENSE`: Upstream MIT license and copyright notice.
 

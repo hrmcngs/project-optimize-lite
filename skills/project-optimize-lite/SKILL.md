@@ -29,7 +29,7 @@ Do not treat a bare link as authorization to install the skill, run target code,
 - Build a small, risk-prioritized test matrix: standalone baseline, each important supported companion, and a few interactions sharing state, hooks, or resources. Record exact versions, configuration, expected outcome, and observed result or blocker. Cover supported minimum/current versions or upgrade paths where relevant; do not attempt every possible combination or claim universal compatibility.
 - Compare standalone and combined behavior to isolate which side introduces a failure. Check API/schema mismatch, registration or namespace collisions, duplicate events, hook ordering, resource ownership, version negotiation, and optional dependencies being absent. Handle unsupported combinations with an accurate early error; do not silently disable required protections or supported features.
 
-For Minecraft runtime performance work, use the focused [Minecraft Runtime Optimize workflow](../minecraft-runtime-optimize/SKILL.md) when useful. It covers tick work, allocations, networking, rendering, and a worked Lisp environment example; apply the parts relevant to the observed bottleneck.
+For Minecraft runtime performance work, use the focused [Minecraft Runtime Optimize workflow](../minecraft-runtime-optimize/SKILL.md) when useful. It covers tick work, allocations, networking, rendering, and cache invalidation; apply the parts relevant to the observed bottleneck.
 
 ### Platform-specific selection
 
